@@ -8,7 +8,7 @@
 
 ## Скачать
 
-**[⬇ Скачать Lira Launcher 1.0.0 (установщик .exe)](https://github.com/stf-24/lira-cleaner-releases/releases/download/v1.0.0/LiraLauncher-Setup-1.0.0.exe)**
+**[⬇ Скачать Lira Launcher 1.0.1 (установщик .exe)](https://github.com/stf-24/lira-cleaner-releases/releases/download/v1.0.1/LiraLauncher-Setup-1.0.1.exe)**
 
 Все версии — на странице [Releases](https://github.com/stf-24/lira-cleaner-releases/releases).
 
@@ -32,6 +32,15 @@
 с правообладателем ЛИРА-САПР.
 
 ## История изменений
+
+### [1.0.1](https://github.com/stf-24/lira-cleaner-releases/releases/tag/v1.0.1)
+
+Дата выпуска: 16.11.2026
+
+Номер версии утвердил: Stf
+
+#### Исправлено
+- Результаты расчёта каждой схемы теперь определяются по её собственному названию. Раньше, если в папке была схема с похожим, но более длинным названием (например, «Рама» и «Рама_01»), часть файлов одной схемы попадала в другую — и при удалении результатов могла удалиться не у той схемы.
 
 ### [1.0.0](https://github.com/stf-24/lira-cleaner-releases/releases/tag/v1.0.0)
 
