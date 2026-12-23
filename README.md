@@ -8,7 +8,7 @@
 
 ## Скачать
 
-**[⬇ Скачать Lira Launcher 1.1.0 (установщик .exe)](https://github.com/stf-24/lira-cleaner-releases/releases/download/v1.1.0/LiraLauncher-Setup-1.1.0.exe)**
+**[⬇ Скачать Lira Launcher 1.1.1 (установщик .exe)](https://github.com/stf-24/lira-cleaner-releases/releases/download/v1.1.1/LiraLauncher-Setup-1.1.1.exe)**
 
 Все версии — на странице [Releases](https://github.com/stf-24/lira-cleaner-releases/releases).
 
@@ -32,6 +32,16 @@
 с правообладателем ЛИРА-САПР.
 
 ## История изменений
+
+### [1.1.1](https://github.com/stf-24/lira-cleaner-releases/releases/tag/v1.1.1)
+
+Дата выпуска: 24.12.2026
+
+Номер версии утвердил: Stf
+
+#### Исправлено
+- Если модели с одинаковым именем лежат в разных папках, в том числе во вложенных, результаты расчёта теперь показываются только у той модели, от расчёта которой они получены. Раньше они показывались у всех таких моделей с пометкой «результаты другой модели с тем же именем».
+- У модели, чьи результаты в Work затёрты расчётом одноимённой модели, в описании справа указано, чьи это результаты.
 
 ### [1.1.0](https://github.com/stf-24/lira-cleaner-releases/releases/tag/v1.1.0)
 
